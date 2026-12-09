@@ -9,9 +9,8 @@ optionally collects Microsoft.Testing.Platform coverage, and fails on scanner or
 
 ## Usage
 
-The following examples target **v3**. During feature-branch validation, use that branch or
-commit reference until `@v3` is published. Existing `@v2` callers remain unchanged until they
-migrate. Install the project's .NET SDKs and restore workloads
+The following examples target the published **v3** release line. Existing `@v2` callers remain
+unchanged until they migrate. Install the project's .NET SDKs and restore workloads
 before authenticating, because SonarQube Cloud's ephemeral token lasts 30 minutes.
 
 ```yaml
